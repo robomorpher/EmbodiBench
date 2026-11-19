@@ -1,0 +1,11 @@
+{
+  "full_description": "Use the closer arm to pick up the red block.",
+  "schema": "{A} is the red block",
+  "preference": "Use the training collection instruction.",
+  "seen": [
+    "Use the closer arm to pick up the {A}."
+  ],
+  "unseen": [
+    "Use the closer arm to pick up the {A}."
+  ]
+}

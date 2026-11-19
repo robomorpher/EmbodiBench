@@ -1,0 +1,29 @@
+{
+  "full_description": "Use both arms to push the red block onto the blue pad at the target location.",
+  "schema": "{A} is the red block, {B} is the blue pad",
+  "preference": "num of words should not exceed 22",
+  "seen": [
+    "Push the {A} onto the {B} with both arms.",
+    "Use both arms to slide the {A} to the {B}.",
+    "Move the {A} to the {B} using dual arms.",
+    "Push the {A} forward until it reaches the {B}.",
+    "Both arms should push the {A} onto the {B}.",
+    "Slide the {A} to the {B} with two arms.",
+    "Use dual arms to push the {A} to the {B}.",
+    "Cooperatively push the {A} onto the {B}.",
+    "Drive the {A} to the {B} using both arms.",
+    "Push the {A} into position on the {B}.",
+    "Move the {A} onto the {B} with bilateral pushing.",
+    "Use both arms to position the {A} on the {B}.",
+    "Push the {A} until it sits on the {B}.",
+    "Slide the {A} forward to the {B} with both arms.",
+    "Relocate the {A} to the {B} by pushing with both arms."
+  ],
+  "unseen": [
+    "Push the {A} to the {B}.",
+    "Move the {A} onto the {B} by pushing.",
+    "Use two arms to push the {A} to the {B}.",
+    "Slide the {A} onto the {B}.",
+    "Push the {A} forward to the {B}."
+  ]
+}

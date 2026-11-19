@@ -1,0 +1,29 @@
+{
+  "full_description": "Use both arms to grasp the red plate from two sides and lift it together to about one meter height.",
+  "schema": "{A} is the red plate or red block",
+  "preference": "num of words should not exceed 22",
+  "seen": [
+    "Lift the {A} with both arms.",
+    "Grasp the {A} from both sides and raise it together.",
+    "Use dual arms to lift the {A} upward.",
+    "Hold the {A} with both arms and elevate it.",
+    "Pick up the {A} bilaterally and lift it high.",
+    "Both arms should lift the {A} together.",
+    "Grab the {A} on both sides and raise it.",
+    "Use two arms to lift the {A} off the table.",
+    "Cooperatively lift the {A} with both arms.",
+    "Raise the {A} together using both arms.",
+    "Secure the {A} with both arms and lift upward.",
+    "Lift the {A} symmetrically with dual arms.",
+    "Take the {A} with both arms and raise it.",
+    "Grasp and lift the {A} using both arms.",
+    "Elevate the {A} with a two-arm cooperative lift."
+  ],
+  "unseen": [
+    "Raise the {A} together with two arms.",
+    "Hold the {A} on both sides and lift it up.",
+    "Use both arms to raise the {A} high.",
+    "Lift the {A} cooperatively from both sides.",
+    "Grab the {A} with two arms and elevate it."
+  ]
+}

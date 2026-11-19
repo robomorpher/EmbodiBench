@@ -1,0 +1,29 @@
+{
+  "full_description": "Pick the red block and green block, place the red block at the center, then stack the green block on top.",
+  "schema": "{A} red block, {B} green block, {a} arm for red block, {b} arm for green block",
+  "preference": "num of words should not exceed 25",
+  "seen": [
+    "{a} places {A} at the center, then {b} stacks {B} on {A}.",
+    "Move {A} to the center with {a}, then stack {B} on {A} with {b}.",
+    "Use {a} for {A} and {b} for {B}, then stack {B} on {A}.",
+    "Place {A} at the center, then put {B} on top using {b}.",
+    "Pick {A} with {a}, place it centrally, then stack {B} with {b}.",
+    "Relocate {A} to the center, then stack {B} above {A}.",
+    "{a} moves {A} to the middle, {b} stacks {B} on {A}.",
+    "Set {A} at the center and stack {B} on it with {b}.",
+    "Grab {A} with {a}, place it down, then stack {B} using {b}.",
+    "Move {A} and {B} to the center and stack {B} on {A}.",
+    "Use {a} to place {A}, then {b} to stack {B} on {A}.",
+    "Center {A} with {a}, then place {B} on top with {b}.",
+    "Pick and place {A}, then stack {B} on {A} with {b}.",
+    "{a} handles {A}, {b} handles {B}, then stack {B} on {A}.",
+    "Put {A} in the center, then add {B} above it with {b}."
+  ],
+  "unseen": [
+    "Place {A} at the center, then stack {B} on {A}.",
+    "Move {A} to the middle and put {B} on top.",
+    "Stack {B} on {A} after placing {A} at the center.",
+    "Set {A} down, then stack {B} above it.",
+    "Put {A} in the center and stack {B} on it."
+  ]
+}

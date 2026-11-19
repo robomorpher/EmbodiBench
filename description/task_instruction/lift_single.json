@@ -1,0 +1,29 @@
+{
+  "full_description": "Use the left arm to grasp the red plate from one side and lift it to about one meter height.",
+  "schema": "{A} is the red plate or red block",
+  "preference": "num of words should not exceed 22",
+  "seen": [
+    "Lift the {A} with the left arm.",
+    "Grasp the {A} from one side and raise it high.",
+    "Use the left arm to pick up and lift the {A}.",
+    "Grab the {A} with the left arm and lift upward.",
+    "Raise the {A} above the table using the left arm.",
+    "Pick up the {A} from the side and lift it.",
+    "Hold the {A} with the left arm and elevate it.",
+    "Use the left arm to lift the {A} to a high position.",
+    "Grasp and lift the {A} with the left arm.",
+    "Take the {A} and lift it with the left arm.",
+    "The left arm should lift the {A} upward.",
+    "Retrieve the {A} from the table edge and lift.",
+    "Secure the {A} with the left arm and raise it.",
+    "Lift the {A} off the table using the left arm.",
+    "Raise the {A} high with a single arm."
+  ],
+  "unseen": [
+    "Lift the {A} upward with one arm.",
+    "Grab the {A} and raise it high.",
+    "Use one arm to lift the {A} from the table.",
+    "Pick up the {A} and elevate it.",
+    "Raise the {A} above the workspace."
+  ]
+}

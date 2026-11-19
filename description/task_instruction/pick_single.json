@@ -1,0 +1,29 @@
+{
+  "full_description": "Use the left arm to grasp the red block on the table and lift it upward.",
+  "schema": "{A} is the red block, {a} is the left arm",
+  "preference": "num of words should not exceed 20",
+  "seen": [
+    "Pick up the {A} with {a}.",
+    "Grasp the {A} and lift it upward.",
+    "Use {a} to grab the {A}.",
+    "Lift the {A} off the table with {a}.",
+    "Take the {A} using {a}.",
+    "Grab the {A} and raise it.",
+    "Use {a} to pick up the {A}.",
+    "Hold the {A} with {a} and lift.",
+    "Pick the {A} from the table with {a}.",
+    "Grasp and lift the {A} using {a}.",
+    "{a} should pick up the {A}.",
+    "Collect the {A} by lifting with {a}.",
+    "Secure the {A} with {a} and lift up.",
+    "Retrieve the {A} from the table using {a}.",
+    "Pick up the {A} and hold it above the table."
+  ],
+  "unseen": [
+    "Lift the {A} off the table.",
+    "Grab the {A} with {a} and raise it.",
+    "Take the {A} and move it upward.",
+    "Use {a} to lift the {A} from the surface.",
+    "Pick the {A} and elevate it with {a}."
+  ]
+}

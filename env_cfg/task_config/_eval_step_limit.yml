@@ -1,0 +1,10 @@
+lift_dual_ss: 300
+pick_dual_ss: 300
+push_dual_ss: 300
+stack_dual_ss: 300
+pick_single: 300
+lift_single: 300
+stack_single: 300
+lift_dual_os: 300
+pick_dual_os: 300
+stack_dual_os: 300

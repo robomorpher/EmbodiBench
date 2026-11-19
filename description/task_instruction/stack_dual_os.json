@@ -1,0 +1,11 @@
+{
+  "full_description": "Place the red block at the center, then stack the green block on it.",
+  "schema": "{A} is the red block, {B} is the green block",
+  "preference": "Use the training collection instruction.",
+  "seen": [
+    "Place the {A} at the center, then stack the {B} on it."
+  ],
+  "unseen": [
+    "Place the {A} at the center, then stack the {B} on it."
+  ]
+}
